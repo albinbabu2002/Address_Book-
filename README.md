@@ -122,7 +122,7 @@ Sort by:
 
 ## 📸 Output
 
-![Search Contact](./Address_Book_output.png)
+![Search Contact](Address_Book_Output.png)
 
 ## 👨‍💻 Author
 
