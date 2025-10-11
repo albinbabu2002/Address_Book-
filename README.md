@@ -1,8 +1,7 @@
 # 📇 Address Book in C
 
-A lightweight, command-line **Address Book application** built in **C**, designed to simulate a real-world contact management system. In our daily lives, we rely on software to store and organize contact details—this project explores how a low-level language like C can handle that process with precision and efficiency.
-
-Using **arrays**, **structures**, **pointers**, and **file I/O**, this project demonstrates how to build a modular, persistent, and user-friendly CLI tool for managing contacts.
+A C-based command-line Address Book application in C, designed to simulate a real-world contact management system. In our daily lives, we rely on software to store and organize contact details. I wanted to explore how language like C can handle this process efficiently.
+This project showcases how contacts can be create, search, edit, delete and sort contacts, with persistent data storage using a CSV file format using arrays, structures, pointers, and File I/O all wrapped in a user-friendly CLI experience.
 
 ---
 ## ✨ Features
