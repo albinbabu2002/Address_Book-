@@ -198,9 +198,9 @@ void searchContact(AddressBook *addressBook)
             if (strcmp(addressBook->contacts[i].name, name) == 0)
             {
                 printf("Contact Found.\n");
-                printf("Name:%s\n", addressBook->contacts[i].name);
-                printf("Name:%s\n", addressBook->contacts[i].phone);
-                printf("Name:%s\n", addressBook->contacts[i].email);
+                printf("Name: %s\n", addressBook->contacts[i].name);
+                printf("Phone: %s\n", addressBook->contacts[i].phone);
+                printf("Email: %s\n", addressBook->contacts[i].email);
                 found = 1;
             }
         }
