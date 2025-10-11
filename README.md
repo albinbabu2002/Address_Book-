@@ -37,7 +37,7 @@ gcc *.c
 ./a.out
 ```
 
-## 📋 Address Book Men
+## 📋 Address Book
 
 1. Create contact
 2. Search contact
@@ -50,9 +50,11 @@ gcc *.c
 
 Enter your choice: 1
 
-Enter the Name: 
-Enter phone number: 
-Enter the Email: 
+ Enter the Name: 
+ 
+ Enter phone number:
+ 
+ Enter the Email: 
 
 <--- Contact saved successfully --->
 
